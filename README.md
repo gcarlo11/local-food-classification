@@ -32,7 +32,7 @@ Due to the large size of the model files (1-2 GB per model), the best-performing
 
 | Model Backbone | Description | Link to Model on Kaggle |
 | :--- | :--- | :--- |
-| **ConvNeXt Large** | Trained ConvNeXt Large variant. | [Kaggle Model: msafarudinpratama/convnext-large fb-in22k-ft-in1k-384-safar](https://www.kaggle.com/models/msafarudinpratama/convnext-large fb-in22k-ft-in1k-384-safar) |
+| **ConvNeXt Large** | Trained ConvNeXt Large variant. | [Kaggle Model: msafarudinpratama/convnext-large.fb-in22k-ft-in1k-384-safar](https://www.kaggle.com/models/msafarudinpratama/convnext-large.fb-in22k-ft-in1k-384-safar) |
 | **EVA02 Large** | Trained EVA02 Large variant. | [Kaggle Model: gioncarlo11/eva02](https://www.kaggle.com/models/gioncarlo11/eva02) |
 | **Ensemble Components** | Includes saved weights for models like `swinv2` and `convnextv2` used in the final ensemble. | [Kaggle Dataset: muanaikhalifah/saved-best-models/data](https://www.kaggle.com/datasets/muanaikhalifah/saved-best-models/data) |
 
